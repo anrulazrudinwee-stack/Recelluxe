@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build
+client/build/
+server/build/
+
+# OS
+.DS_Store
+Thumbs.db
